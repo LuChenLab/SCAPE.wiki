@@ -1,1 +1,1 @@
-Welcome to the SCAPE wiki!
+[Tutorial page](https://github.com/zhou-ran/SCAPE/wiki)
