@@ -3,9 +3,9 @@ Welcome to the SCAPE wiki
 SCAPE (**S**ingle **C**ell **A**lternative **P**olyadenylation using **E**xpectation-maximization) is a tool to explore alternative polyadenylation at single cell level based 3'-tag sequencing data.
 
 Some jargons 
-pA site: polyadenylation site. 
-APA: alternative polyadenylation. 
-polyA: a stretch of A residues. 
+* pA site: polyadenylation site. 
+* APA: alternative polyadenylation. 
+* polyA: a stretch of A residues. 
 
 ## General introduction
 SCAPE models the scRNA-seq data as a mixture of K isoform components and one noise component, i.e. a read either comes from an APA isoform or belongs to noise. The i th (i = 1…K) isoform component has three parameters: (a) the mean position of the pA site α_i, (b) the standard deviation (std) of the pA site β_i, (c) the weight or proportion π_i. The number of components is automatically selected using Bayesian Information Criterion (BIC). We use the Expectation-Maximization (EM) algorithm and numerical optimization to infer the parameters.
