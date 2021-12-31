@@ -59,8 +59,10 @@ Idents(gene_obj) <- 'cellIdent'
 
 UMAPPlot(gene_obj, label = T) + NoLegend()
 ```
+
+
 ![](https://github.com/LuChenLab/SCAPE/tree/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-3-1.png)
-![](https://github.com/LuChenLab/SCAPE/tree/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-3-1.png)
+
 
 Load the APA expression matrix into Seurat.
 -------------------------------------------
