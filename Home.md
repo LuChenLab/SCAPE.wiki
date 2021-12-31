@@ -7,16 +7,7 @@ SCAPE models the scRNA-seq data as a mixture of K isoform components and one noi
 
 ## Topics
 
-* [Getting Started with SCAPE](https://github.com/zhou-ran/SCAPE/wiki)
-    * [Tutorial](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
-
-* [Analysis APA in R](https://github.com/zhou-ran/SCAPE/wiki)
-    * [Brain and bone marrow](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial.md)
-    * [mouse HSC](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/HSC_tutorial.md)
-
-
-
-
-
-For questions regarding the usage of SCAPE use the [issues](https://github.com/zhou-ran/SCAPE/issues) section.
+* [Single-end scRNAseq datasets (10X genomics)](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
+* [Mouse HSC dataset analysis](./tutorial/HSC_tutorial.md)
+* [Mouse brain and bone marrow analysis](./tutorial/Tutorial.md)
 
