@@ -1,11 +1,14 @@
-## Getting Started
+## Examples
+* [SCAPE toy example (simulated dataset, single-end? pair-end?) TODO]()
+* [Pair-end scRNAseq datasets (Microwell-seq)](Run-SCAPE-on-pair-end-scRNAseq-datasets-(Microwell-seq))
+* [Single-end scRNAseq datasets (10X genomics)](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
+* [Differential APA analysis (Mouse brain vs bone marrow, R)](Differential-APA-analysis-(Mouse-brain-vs-bone-marrow,-R))
+* [APA dynamics analysis (mouse HSC, R)](APA-dynamics-analysis-(mouse-HSC,-R))
 
-* [Getting Started with SCAPE](https://github.com/zhou-ran/SCAPE/wiki)
-    * [Tutorial](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
-
-* [Analysis APA in R](https://github.com/zhou-ran/SCAPE/wiki)
-    * [Brain and bone marrow](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial.md)
-    * [mouse HSC](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/HSC_tutorial.md)
+## Other topics
+* [Change default parameters of SCAPE](Change-default-parameters-of-SCAPE)
+* [Obtaining insert size distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+* [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
 
 <!-- ## Migration Guide
 
