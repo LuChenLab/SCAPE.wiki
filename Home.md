@@ -13,7 +13,7 @@ SCAPE models the scRNA-seq data as a mixture of K isoform components and one noi
 * [APA dynamics analysis (mouse HSC, R)](APA-dynamics-analysis-(mouse-HSC,-R))
 
 ## Other topics
-* [Change default parameters of SCAPE TODO]()
+* [Change default parameters of SCAPE](Change-default-parameters-of-SCAPE)
 * [Obtaining insert size distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
 * [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
 
