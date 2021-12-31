@@ -6,7 +6,7 @@ SCAPE (**S**ingle **C**ell **A**lternative **P**olyadenylation using **E**xpecta
 SCAPE models the scRNA-seq data as a mixture of K isoform components and one noise component, i.e. a read either comes from an APA isoform or belongs to noise. The i th (i = 1…K) isoform component has three parameters: (a) the mean position of the pA site α_i, (b) the standard deviation (std) of the pA site β_i, (c) the weight or proportion π_i. The number of components is automatically selected using Bayesian Information Criterion (BIC). We use the Expectation-Maximization (EM) algorithm and numerical optimization to infer the parameters.
 
 ## Examples
-* [SCAPE toy example (simulated dataset) TODO]()
+* [SCAPE toy example (simulated dataset, single-end? pair-end?) TODO]()
 * [Pair-end scRNAseq datasets (Microwell-seq)](Run-SCAPE-on-pair-end-scRNAseq-datasets-(Microwell-seq))
 * [Single-end scRNAseq datasets (10X genomics)](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
 * [Differential APA analysis (Mouse brain vs bone marrow, R)](Differential-APA-analysis-(Mouse-brain-vs-bone-marrow,-R))
@@ -16,6 +16,9 @@ SCAPE models the scRNA-seq data as a mixture of K isoform components and one noi
 * [Change default parameters of SCAPE TODO]()
 * [Obtaining insert size distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
 * [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+
+## Questions
+Visit [issues](issues)
 
 
 
