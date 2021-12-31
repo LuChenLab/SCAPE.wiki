@@ -18,7 +18,7 @@ SCAPE models the scRNA-seq data as a mixture of K isoform components and one noi
 * [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
 
 ## Questions
-Visit [issues](issues)
+Visit [issues](./issues)
 
 
 
