@@ -42,7 +42,7 @@ VlnPlot(
 )
 ```
 
-![](./tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-2-1.png)
+![](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-2-1.png)
 
 ``` r
 gene_obj %<>% NormalizeData %<>% ScaleData
@@ -60,9 +60,7 @@ Idents(gene_obj) <- 'cellIdent'
 UMAPPlot(gene_obj, label = T) + NoLegend()
 ```
 
-
-![](https://github.com/LuChenLab/SCAPE/tree/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-3-1.png)
-
+![](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-3-1.png)
 
 Load the APA expression matrix into Seurat.
 -------------------------------------------
@@ -113,7 +111,7 @@ VlnPlot(
 )
 ```
 
-![](https://github.com/LuChenLab/SCAPE/tree/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-6-1.png)
+![](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-6-1.png)
 
 Annotation of pA
 ----------------
@@ -157,7 +155,7 @@ FeaturePlot(gene_obj,
                  ncol = 3)
 ```
 
-![](https://github.com/LuChenLab/SCAPE/tree/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-9-1.png)
+![](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial_files/figure-markdown_github/unnamed-chunk-9-1.png)
 
 ----------------------------
-![](https://github.com/LuChenLab/SCAPE/tree/main/tutorial/Tutorial_files/figure-markdown_github/Bzw1.png)
+![](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial_files/figure-markdown_github/Bzw1.png)
