@@ -16,16 +16,16 @@ Minimum number of pA sites. Default value is 1.
 
 ### PolyA length parameters
 
-Empirical polyA length parameters
-"LA_dis_arr" are distinct lengths of polyA lengths in the dataset
+Empirical polyA length parameters\
+"LA_dis_arr" are distinct lengths of polyA lengths in the dataset\
 "pmf_LA_dis_arr" are the number of reads for each distinct polyA length
 
-If empirical polyA length parameters are set to "None", the algorithm will use uniform distribution by sampling from Unif(min_LA, max_LA). 
-"min_LA" minimum polyA length
+If empirical polyA length parameters are set to "None", the algorithm will use uniform distribution by sampling from Unif(min_LA, max_LA).\ 
+"min_LA" minimum polyA length\
 "max_LA" maximum polyA length
 
 ### Insert size parameters
-"mu_f" mean of insert size
+"mu_f" mean of insert size\
 "sigma_f" std of insert size
 
 ### min_ws
