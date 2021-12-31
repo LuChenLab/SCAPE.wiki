@@ -7,7 +7,11 @@ SCAPE models the scRNA-seq data as a mixture of K isoform components and one noi
 
 ## Topics
 
+* [SCAPE toy example (simulated dataset) TODO ]()
 * [Single-end scRNAseq datasets (10X genomics)](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
 * [Differential APA analysis (Mouse brain vs bone marrow, R)](Differential-APA-analysis-(Mouse-brain-vs-bone-marrow,-R))
 * [APA dynamics analysis (mouse HSC, R)](APA-dynamics-analysis-(mouse-HSC,-R))
+* [Obtaining insert size distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+* [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+
 
