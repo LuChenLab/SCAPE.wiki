@@ -20,7 +20,7 @@ Empirical polyA length parameters\
 "LA_dis_arr" are distinct lengths of polyA lengths in the dataset\
 "pmf_LA_dis_arr" are the number of reads for each distinct polyA length
 
-If empirical polyA length parameters are set to "None", the algorithm will use uniform distribution by sampling from Unif(min_LA, max_LA).\ 
+If empirical polyA length parameters are set to "None", the algorithm will use uniform distribution by sampling from Unif(min_LA, max_LA).\   
 "min_LA" minimum polyA length\
 "max_LA" maximum polyA length
 
