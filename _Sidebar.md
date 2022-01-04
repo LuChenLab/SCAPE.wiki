@@ -1,5 +1,5 @@
 ## Examples
-* [SCAPE toy example (simulated dataset, single-end? pair-end?) TODO]()
+* [SCAPE toy example (simulated dataset) ](simulation)
 * [Pair-end scRNAseq datasets (Microwell-seq)](Run-SCAPE-on-pair-end-scRNAseq-datasets-(Microwell-seq))
 * [Single-end scRNAseq datasets (10X genomics)](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
 * [Differential APA analysis (Mouse brain vs bone marrow, R)](Differential-APA-analysis-(Mouse-brain-vs-bone-marrow,-R))
@@ -7,8 +7,8 @@
 
 ## Other topics
 * [Change default parameters of SCAPE](Change-default-parameters-of-SCAPE)
-* [Obtaining insert size distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
-* [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+* [Obtaining insert size distribution from scRNA-seq data (mouse scRNA-seq example) ](Obtaining-insert-size-distribution) 
+* [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) ](polyA-size) 
 
 <!-- ## Migration Guide
 
