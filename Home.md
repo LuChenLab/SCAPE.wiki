@@ -19,8 +19,9 @@ SCAPE models the scRNA-seq data as a mixture of K isoform components and one noi
 
 ## Other topics
 * [Change default parameters of SCAPE](Change-default-parameters-of-SCAPE)
-* [Obtaining insert size distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
-* [Obtaining polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+* [Estimate insert size distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+* [Estimate polyA length distribution from scRNA-seq data (mouse scRNA-seq example) TODO]() 
+* [Speed of SCAPE TODO]() 
 
 ## Questions
 Visit [issues](https://github.com/LuChenLab/SCAPE/issues) or contact [@zhou-ran](https://github.com/zhou-ran) regarding bioinformatics issues, [@chengl7](https://github.com/chengl7) regarding statistics/algorithm issues.
