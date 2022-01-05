@@ -1,4 +1,4 @@
-# 1. Download the data 
+## 1. Download the data 
 
 First you want to clone SCAPE repository to your local computer.
 
