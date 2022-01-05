@@ -56,9 +56,12 @@ pmf_la_dis_arr[names(tmp_val)] <- unname(tmp_val)
 print(la_dis_arr)
 # [1]  10  30  50  70  90 110 130
 
+pmf_la_dis_arr <- table(cut(dt_length, c(0, la_dis_arr)))
+names(pmf_la_dis_arr) <- la_dis_arr
+
 print(pmf_la_dis_arr)
-#           10           30           50           70           90          110          130 
-# 1.822616e-04 1.353206e-01 1.952803e-04 8.679124e-06 0.000000e+00 0.000000e+00 0.000000e+00 
+#    10     30     50     70     90    110    130 
+# 19586 132252  97910    205     27      2      0 
 
 ```
 
@@ -69,8 +72,7 @@ Then call APA with estimated `pmf_la_dis_arr`
 python SCAPE/main.py apamix \
 ... \
 --la_dis_arr '[10, 30, 50, 70, 90, 110, 130]' \
---pmf_la_dis_arr '[1.822616e-04,1.353206e-01,1.952803e-04m,8.679124e-06m,0.000000e+00m,0.000000e+00m,0.000000e+00 ]'
+--pmf_la_dis_arr '[19586,132252,97910,205,27,2,0]'
 
 ```
-
 
