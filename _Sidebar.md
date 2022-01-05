@@ -1,5 +1,5 @@
 ## Examples
-* [SCAPE toy example (simulated dataset) ](simulation)
+* [SCAPE toy example (simulated dataset) ](SCAPE-toy-example-(simulated-dataset))
 * [Pair-end scRNAseq datasets (Microwell-seq)](Run-SCAPE-on-pair-end-scRNAseq-datasets-(Microwell-seq))
 * [Single-end scRNAseq datasets (10X genomics)](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
 * [Differential APA analysis (Mouse brain vs bone marrow, R)](Differential-APA-analysis-(Mouse-brain-vs-bone-marrow,-R))
