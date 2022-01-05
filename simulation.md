@@ -64,7 +64,7 @@ The meaning of options are given as follows
 * -o: output directory
 
 
-### output
+### part 3: check outputs
 `tutorial/pasite.csv.gz` is the final output, the first and second columns was pA sites ( `chromosome:mean_of_pA_site:beta_of_pA_site:strand`) and its abundance after deduplicates. 
 
 ```shell
