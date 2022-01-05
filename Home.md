@@ -8,7 +8,7 @@ Some jargons
 * polyA: a stretch of A residues. 
 
 ## General introduction
-SCAPE models the scRNA-seq data as a mixture of K isoform components and one noise component, i.e. a read either comes from an APA isoform or belongs to noise. The i th (i = 1…K) isoform component has three parameters: (a) the mean position of the pA site α_i, (b) the standard deviation (std) of the pA site β_i, (c) the weight or proportion π_i. The number of components is automatically selected using Bayesian Information Criterion (BIC). We use the Expectation-Maximization (EM) algorithm and numerical optimization to infer the parameters.
+SCAPE models the scRNA-seq data as a mixture of K isoform components and one noise component, i.e. a read either comes from an APA isoform or belongs to noise. The $i$ th ($i = 1…K$) isoform component has three parameters: (a) the mean position of the pA site $α_i$, (b) the standard deviation (std) of the pA site$ β_i$, (c) the weight or proportion $π_i$. The number of components is automatically selected using Bayesian Information Criterion (BIC). We use the Expectation-Maximization (EM) algorithm and numerical optimization to infer the parameters.
 
 ## Examples
 * [SCAPE toy example (simulated dataset) ](simulation)
@@ -24,7 +24,6 @@ SCAPE models the scRNA-seq data as a mixture of K isoform components and one noi
 
 ## Questions
 Visit [issues](https://github.com/LuChenLab/SCAPE/issues) or contact [@zhou-ran](https://github.com/zhou-ran) regarding bioinformatics issues, [@chengl7](https://github.com/chengl7) regarding statistics/algorithm issues.
-
 
 
 
