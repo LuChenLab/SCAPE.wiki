@@ -32,7 +32,7 @@ zcat Mus_musculus.GRCm38.88.gtf.gz | bedtools sort -i /dev/stdin  | bgzip > Mus_
 
 python SCAPE/main.py prepare \
 --gtf Mus_musculus.GRCm38.88.gtf.gz \
---prefix GRCh38
+--prefix GRCm38
 
 ```
 
@@ -44,13 +44,14 @@ Check the output file.
 
 ```shell
 
-$ head -n 3 GRCh38_utr.bed
+$ head -n 3 GRCm38_utr.bed
 1	30976	31109	+
 1	34554	35481	-
 1	69037	71585	+
 
 ```
 
+If you didn't prepare a bed file, we prepared a toy bed file for this tutorial in `example_data/GRCm38_utr.bed`.
 
 ### part 2: APA inference
 
@@ -61,7 +62,7 @@ The following commands will estimate APA events in simulation datasets.
 python SCAPE/main.py apamix \
 --bed example_data/chr1_utr.bed \
 --bam example_data/chr1.bam \
---cb example_data/exabarcode.tsv \
+--cb example_data/barcode.tsv \
 -o ./tutorial \
 --tag CB,UR \
 --cores 4
