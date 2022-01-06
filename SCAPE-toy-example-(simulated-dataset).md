@@ -35,9 +35,22 @@ python SCAPE/main.py prepare \
 --prefix GRCh38
 
 ```
+
 The meaning of the required options are given as follows
 - --gtf: the sorted gtf file, gzip or not both OK.
 - --prefix: the prefix of output file name.
+
+Check the output file.
+
+```shell
+
+$ head -n 3 GRCh38_utr.bed
+1	30976	31109	+
+1	34554	35481	-
+1	69037	71585	+
+
+```
+
 
 ### part 2: APA inference
 
