@@ -55,6 +55,15 @@ If you didn't prepare a bed file, we prepared a toy bed file for this tutorial i
 
 ### part 2: APA inference
 
+
+Note that the `barcode.tsv` contains the valid cell barcode for calling APA events, and each line represent a cell.
+
+```shell
+$ cat barcode.tsv
+AAAAAAAAAAAA
+```
+
+
 The following commands will estimate APA events in simulation datasets.
 
 ```shell
