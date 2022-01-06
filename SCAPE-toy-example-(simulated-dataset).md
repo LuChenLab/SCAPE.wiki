@@ -26,18 +26,33 @@ The analysis consists of two parts.
 Download GTF files from [Ensembl database](https://www.ensembl.org/info/data/ftp/index.html)
 Since we are using the mouse genome, we choose the [mouse genome](http://ftp.ensembl.org/pub/release-105/gtf/mus_musculus/) annotations. You can download "Mus_musculus.GRCm38.88.gtf.gz" for this analysis.
 
+```shell
+
+zcat Mus_musculus.GRCm38.88.gtf.gz | bedtools sort -i /dev/stdin  | bgzip > Mus_musculus.GRCm38.88.gtf.gz
+
+python SCAPE/main.py prepare \
+--gtf Mus_musculus.GRCm38.88.gtf.gz \
+--prefix GRCh38
+
+```
+The meaning of the required options are given as follows
+- --gtf: the sorted gtf file, gzip or not both OK.
+- --prefix: the prefix of output file name.
+
 ### part 2: APA inference
 
 The following commands will estimate APA events in simulation datasets.
 
 ```shell
+
 python SCAPE/main.py apamix \
 --bed example_data/chr1_utr.bed \
 --bam example_data/chr1.bam \
 --cb example_data/exabarcode.tsv \
 -o ./tutorial \
 --tag CB,UR \
---cores 12
+--cores 4
+
 ```
 
 
