@@ -60,7 +60,7 @@ The following commands will estimate APA events in simulation datasets. The inpu
 - chr1.bam: bam file containing mapped reads
 - barcode.tsv: cell barcodes in scRNA-seq protocols, each line represents a cell.
 
-Note that the `barcode.tsv` contains the valid cell barcode for calling APA events, and each line represent a cell.
+Note that here we only simulate data for one cell, so `barcode.tsv` only contains one cell barcode, there should be more lines if you are running for real data scRNA-seq datasets.
 
 ```shell
 $ cat example_data/barcode.tsv
