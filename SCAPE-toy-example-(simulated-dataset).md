@@ -1,6 +1,6 @@
 ## 1. Download the data 
 
-First you want to clone SCAPE repository to your local computer.
+First you want to clone SCAPE repository to your local computer, either by direct download or using the following command.
 
 ```shell
 $ git clone https://github.com/LuChenLab/SCAPE
@@ -51,10 +51,14 @@ $ head -n 3 GRCm38_utr.bed
 
 ```
 
-If you didn't prepare a bed file, we prepared a toy bed file for this tutorial in `example_data/GRCm38_utr.bed`.
+We have also provide the bed file `example_data/GRCm38_utr.bed` that list the 3'UTR of the chosen genes. 
 
 ### part 2: APA inference
 
+The following commands will estimate APA events in simulation datasets. The input files are three files
+- GRCm38_utr.bed: the 3'UTR regions of genes
+- chr1.bam: bam file containing mapped reads
+- barcode.tsv: cell barcodes in scRNA-seq protocols, each line represents a cell.
 
 Note that the `barcode.tsv` contains the valid cell barcode for calling APA events, and each line represent a cell.
 
@@ -62,9 +66,6 @@ Note that the `barcode.tsv` contains the valid cell barcode for calling APA even
 $ cat example_data/barcode.tsv
 AAAAAAAAAAAA
 ```
-
-
-The following commands will estimate APA events in simulation datasets.
 
 ```shell
 
@@ -78,27 +79,23 @@ python SCAPE/main.py apamix \
 
 ```
 
-
-
 The meaning of the required options are given as follows
 * --bed: a text file contains  3'UTR's genome coordinate which was splitted by tab.
 * --bam: a bam file contains sequence alignment information.
-* --cb: a text file contains cell barcode information, each line represent for a individual cell.
+* --cb: a text file contains cell barcode information, each line represent for an individual cell.
 * --tag: the name of tags in bam file indicate cell barcode and unique molecular identifier (UMI).
 * --cores: how many cores will be used
 * -o: output directory
 
 
+Other customized options:
 
-Other personalized options:
-
-- --n_max_apa: The maximum number of pA sites. Default value is 5.
+- --n_max_apa: The maximum number of pA sites. Default value is 5. You can set this number as large as possible, but this will take much longer running times. It is only recommended to increase this number if the discovered number of pA sites is 5. 
 - --n_min_apa: The minimum number of pA sites. Default value is 1.
-- --la_dis_arr : The distinct lengths of polyA lengths in the dataset.  if you want to personalize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/polyA-size).
-- --pmf_la_dis_arr TEXT  The the number of reads for each distinct polyA length. if you want to personalize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/polyA-size).
--   --mu_f : The mean of insert size for illumina library. Default: 300. if you want to personalize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/Obtaining-insert-size-distribution).
--   --sigma_f: The std of insert size for illumina library. Default: 50. if you want to personalize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/Obtaining-insert-size-distribution).
-
+- --la_dis_arr : The distinct lengths of polyA lengths in the dataset.  if you want to customize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/polyA-size).
+- --pmf_la_dis_arr TEXT  The the number of reads for each distinct polyA length. if you want to customize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/polyA-size).
+-   --mu_f : The mean of insert size for illumina library. Default: 300. if you want to customize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/Obtaining-insert-size-distribution).
+-   --sigma_f: The std of insert size for illumina library. Default: 50. if you want to customize this, please check [this](https://github.com/LuChenLab/SCAPE/wiki/Obtaining-insert-size-distribution).
 
 ### check outputs
 `tutorial/pasite.csv.gz` is the final output, the first and second columns was pA sites ( `chromosome:mean_of_pA_site:beta_of_pA_site:strand`) and its abundance after deduplicates. 
