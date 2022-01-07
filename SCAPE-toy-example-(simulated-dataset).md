@@ -59,7 +59,7 @@ If you didn't prepare a bed file, we prepared a toy bed file for this tutorial i
 Note that the `barcode.tsv` contains the valid cell barcode for calling APA events, and each line represent a cell.
 
 ```shell
-$ cat barcode.tsv
+$ cat example_data/barcode.tsv
 AAAAAAAAAAAA
 ```
 
@@ -69,7 +69,7 @@ The following commands will estimate APA events in simulation datasets.
 ```shell
 
 python SCAPE/main.py apamix \
---bed example_data/chr1_utr.bed \
+--bed example_data/GRCm38_utr.bed \
 --bam example_data/chr1.bam \
 --cb example_data/barcode.tsv \
 -o ./tutorial \
