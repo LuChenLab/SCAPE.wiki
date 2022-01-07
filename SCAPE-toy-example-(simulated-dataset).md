@@ -8,8 +8,8 @@ $ git clone https://github.com/LuChenLab/SCAPE
 ```
 
 Then you will find the toy example files in folder `example_data` to start the analysis, which contains the following files
-* chr1.bam: simulated pair-end scRNA-seq datasets
-* chr1_utr.bed: gtf file contains the gene annotations
+* chr1.bam: simulated single-end scRNA-seq datasets
+* GRCm38_utr.bed: gtf file contains the gene annotations
 * barcode.tsv: text file contains the cell barcode information
 
 This is a simulated single-end dataset using mouse annotations, which contains 500000 reads for 10 genes. 
