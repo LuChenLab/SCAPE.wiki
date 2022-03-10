@@ -26,6 +26,8 @@ The analysis consists of two parts.
 Download GTF files from [Ensembl database](https://www.ensembl.org/info/data/ftp/index.html)
 Since we are using the mouse genome, we choose the [mouse genome](http://ftp.ensembl.org/pub/release-105/gtf/mus_musculus/) annotations. You can download "Mus_musculus.GRCm38.88.gtf.gz" for this analysis.
 
+
+
 ```shell
 
 zcat Mus_musculus.GRCm38.88.gtf.gz | bedtools sort -i /dev/stdin  | bgzip > Mus_musculus.GRCm38.88.gtf.gz
@@ -40,7 +42,7 @@ The meaning of the required options are given as follows
 - --gtf: the sorted gtf file, gzip or not both OK.
 - --prefix: the prefix of output file name.
 
-Check the output file.
+Check the output file. And notice that there is no 'Chr' prefix for chromosome id in this tutorial, user should make sure that the gtf file should match with file used for alignment.
 
 ```shell
 
