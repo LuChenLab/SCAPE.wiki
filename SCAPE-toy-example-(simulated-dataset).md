@@ -2,8 +2,24 @@
 
 First you want to clone SCAPE repository to your local computer, either by direct download or using the following command.
 
+**For the impatient,**
+
 ```shell
-$ git clone https://github.com/LuChenLab/SCAPE
+git clone https://github.com/LuChenLab/SCAPE
+
+conda create -n scape python=3.7.3
+
+conda source activate scape
+
+pip install -r SCAPE/requirements.txt
+
+python SCAPE/main.py apamix \
+--bed SCAPE/example_data/GRCm38_utr.bed \
+--bam SCAPE/example_data/chr1.bam \
+--cb SCAPE/example_data/barcode.tsv \
+-o ./tutorial \
+--tag CB,UR \
+--cores 12
 
 ```
 
