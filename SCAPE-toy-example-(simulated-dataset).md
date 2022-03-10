@@ -30,10 +30,10 @@ Since we are using the mouse genome, we choose the [mouse genome](http://ftp.ens
 
 ```shell
 
-zcat Mus_musculus.GRCm38.88.gtf.gz | bedtools sort -i /dev/stdin  | bgzip > Mus_musculus.GRCm38.88.gtf.gz
+zcat Mus_musculus.GRCm38.88.gtf.gz | bedtools sort -i /dev/stdin  | bgzip > Mus_musculus.GRCm38.88.sorted.gtf.gz
 
 python SCAPE/main.py prepare \
---gtf Mus_musculus.GRCm38.88.gtf.gz \
+--gtf Mus_musculus.GRCm38.88.sorted.gtf.gz \
 --prefix GRCm38
 
 ```
