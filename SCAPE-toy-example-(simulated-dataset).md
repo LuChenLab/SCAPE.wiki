@@ -11,6 +11,8 @@ conda create -n scape python=3.7.3
 
 conda source activate scape
 
+conda install -c bioconda bedtools==2.26.0
+
 pip install -r SCAPE/requirements.txt
 
 python SCAPE/main.py apamix \
