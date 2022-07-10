@@ -7,11 +7,16 @@ First you want to clone SCAPE repository to your local computer, either by direc
 ```shell
 git clone https://github.com/LuChenLab/SCAPE
 
+conda install mamba
+
 conda create -n scape python=3.7.3
 
 conda source activate scape
 
-conda install -c bioconda bedtools==2.26.0
+# if you don't install R, please run this
+# mamba install -c conda-forge r-base
+
+mamba install -c bioconda bedtools==2.26.0
 
 pip install -r SCAPE/requirements.txt
 
